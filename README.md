@@ -2,6 +2,12 @@
 
 **Evaluation tooling: [Hussain Ali](https://github.com/itshussainsprojects)**
 
+## Project walkthrough
+
+The project asks how to detect confident but false cybersecurity answers. It runs the same cases through two providers, records responses in one schema, and separates human labeling from data collection. The figure is from the original run; the released evaluator uses the smaller curated prompt set.
+
+![Original comparison chart: historical hallucination rates on 15 prompts per model](charts/overall-rate.png)
+
 ## Problem
 
 A model can answer a cybersecurity question confidently while inventing a reference or contradicting the facts. This project tests whether those failures can be captured, classified, and reviewed side by side instead of relying on a single accuracy score.
